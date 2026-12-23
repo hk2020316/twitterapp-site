@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>免责声明 - TwitterApp.com</title>
+    <meta name="description" content="TwitterApp.com 免责声明：本站为非官方推特App下载教程站，Twitter/X商标归X Corp.所有，教程仅供参考，下载请认准官方商店。">
+    <meta name="keywords" content="免责声明,TwitterApp.com,推特App下载,非官方">
+    <link rel="canonical" href="https://twitterapp.com/disclaimer.html" />
+    <style>
+        :root {
+            --bg-page: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-subtle: #f1f5f9;
+            --text-main: #0f172a;
+            --text-body: #475569;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --primary: #0284c7;
+            --primary-hover: #0369a1;
+            --dark-btn: #0f172a;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .container {
+            max-width: 896px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        /* Header */
+        header {
+            background: var(--bg-card);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        .header-inner {
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .brand-logo {
+            background: #000000;
+            color: #ffffff;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 18px;
+            line-height: 1.2;
+        }
+        .brand-name {
+            font-weight: 700;
+            font-size: 18px;
+            letter-spacing: -0.02em;
+        }
+        .brand-name span {
+            color: #0ea5e9;
+        }
+        nav {
+            display: flex;
+            gap: 24px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-body);
+        }
+        nav a:hover, nav a.active {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        /* Breadcrumb */
+        .breadcrumb {
+            padding: 18px 0 0;
+            font-size: 13px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .breadcrumb a:hover {
+            color: var(--primary);
+        }
+        main {
+            padding: 20px 0 40px;
+        }
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+            padding: 32px;
+            margin-bottom: 28px;
+        }
+        /* Channel Header */
+        .channel-hero {
+            padding: 32px;
+        }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #f0f9ff;
+            color: #0369a1;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .channel-desc {
+            color: var(--text-body);
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+        .cat-pills {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .cat-pill {
+            background: var(--bg-subtle);
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .cat-pill:hover {
+            background: var(--dark-btn);
+            color: #ffffff;
+            border-color: var(--dark-btn);
+        }
+        /* Section Titles */
+        .section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 18px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 12px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+        .section-sub {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        /* Article List Grid */
+        .article-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .article-card {
+            display: block;
+            background: var(--bg-page);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px 22px;
+            transition: border-color 0.2s, transform 0.15s, background-color 0.2s;
+        }
+        .article-card:hover {
+            border-color: var(--primary);
+            background: #ffffff;
+            transform: translateY(-1px);
+        }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        .tag {
+            background: #e0f2fe;
+            color: #0369a1;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+        .tag-hot {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        .article-card h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        .article-card:hover h3 {
+            color: var(--primary);
+        }
+        .article-card p {
+            font-size: 14px;
+            color: var(--text-body);
+            line-height: 1.65;
+        }
+
+        /* Prose */
+        .prose h2 { margin: 26px 0 10px; }
+        .prose h2:first-of-type { margin-top: 6px; }
+        .prose p { color: var(--text-body); font-size: 15px; line-height: 1.85; margin-bottom: 12px; }
+        .prose ul { color: var(--text-body); font-size: 15px; line-height: 1.85; margin: 0 0 12px 20px; }
+        .prose a { color: var(--primary); }
+        .prose a:hover { text-decoration: underline; }
+        .updated { font-size: 13px; color: var(--text-muted); margin-bottom: 18px; }
+        .footer-links { display: flex; justify-content: center; gap: 16px; margin-bottom: 10px; font-size: 12px; color: var(--text-muted); flex-wrap: wrap; }
+        .footer-links a:hover { color: var(--primary); }
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 16px 16px 40px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+        footer p {
+            margin-bottom: 6px;
+        }
+        @media (max-width: 640px) {
+            nav {
+                display: none;
+            }
+            h1 {
+                font-size: 23px;
+            }
+            .card, .channel-hero {
+                padding: 22px 18px;
+            }
+        }
+        </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-logo">𝕏</span>
+                <span class="brand-name">TwitterApp<span>.com</span></span>
+            </a>
+            <nav>
+                <a href="index.html">首页下载</a>
+                <a href="google-play.html">安卓商店版</a>
+                <a href="app-store.html">苹果iOS版</a>
+                <a href="tutorials.html">使用教程</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">首页</a>
+            <span>/</span>
+            <span>免责声明</span>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class="card channel-hero prose">
+            <div class="badge">免责声明</div>
+            <h1>免责声明</h1>
+            <p class="channel-desc">使用本站内容前，请先了解以下说明。</p>
+            <p class="updated">更新日期：2026年12月23日</p>
+            <h2>一、非官方说明</h2>
+            <p>本站（TwitterApp.com）为非官方信息聚合与教程站，与 X Corp. 无关，也未获得 X Corp. 的授权或背书。Twitter、X 及相关名称、图标、商标均归 X Corp. 所有，本站提及仅用于教程说明。</p>
+            <h2>二、教程仅供参考</h2>
+            <p>本站教程基于整理时的官方商店页面与常见机型情况编写，仅供参考。官方应用、商店政策和手机系统会不断变化，实际操作请以官方商店页面和你手机上的提示为准。因按教程操作产生的后果，由操作者自行承担。</p>
+            <h2>三、下载请认准官方商店</h2>
+            <p>下载推特 App 请认准官方应用商店（Google Play / App Store），并核对开发者为 X Corp.。本站不提供来历不明的安装包；如你在其他渠道下载到不明安装包，其安全性本站无法保证，相关风险自行承担。</p>
+            <h2>四、版本信息</h2>
+            <p>本站提到的版本号、更新记录仅供参考，最新版本以官方商店页面显示为准。</p>
+            <h2>五、机型兼容说明</h2>
+            <p>部分机型可能无法安装推特 App，例如鸿蒙 NEXT / 7.0 机型可能被卓易通提示“暂不支持此应用”。这类情况属于手机系统限制，本站不承诺一定能装，建议改用浏览器访问 x.com 网页版。</p>
+            <h2>六、第三方链接</h2>
+            <p>本站页面可能包含指向官方商店、x.com 等第三方网站的链接。第三方网站的内容、政策与服务由其运营方负责，本站不对第三方网站的内容和由此产生的后果承担责任，访问时请自行判断。</p>
+            <h2>七、代下载与外区 ID</h2>
+            <p>站长代下载 App 收人工费 5 元，苹果外区 ID 可向站长购买。是否购买由用户自愿决定；因手机系统限制确实装不了的，请先与站长确认再付费。</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="about.html">关于我们</a>
+                <a href="contact.html">联系我们</a>
+                <a href="disclaimer.html">免责声明</a>
+                <a href="privacy.html">隐私条款</a>
+            </div>
+            <p>© 2026 TwitterApp.com - 推特App下载与使用指南</p>
+            <p>免责声明：本站为非官方信息聚合导航站，仅提供官方应用商店入口及安装教程整理。Twitter 及 X 商标归 X Corp. 所有。</p>
+        </div>
+    </footer>
+
+</body>
+</html>
