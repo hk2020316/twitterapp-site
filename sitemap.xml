@@ -20,4 +20,6 @@
   <url><loc>https://twitterapp.com/app-store-china.html</loc></url>
   <url><loc>https://twitterapp.com/honor.html</loc></url>
   <url><loc>https://twitterapp.com/latest.html</loc></url>
+  <url><loc>https://twitterapp.com/verify-human.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://twitterapp.com/verify-cloudflare.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
