@@ -377,7 +377,8 @@
             width: 100%;
             border-collapse: collapse;
             font-size: 14px;
-            text-align: left;        }
+            text-align: left;
+        }
         th, td {
             padding: 13px 14px;
             border-bottom: 1px solid var(--border-color);
@@ -585,6 +586,17 @@
                 </a>
             </div>
 
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;">
+                <a href="verify-human.html" style="display:block;padding:14px 16px;border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc;">
+                    <strong style="display:block;font-size:15px;">真人验证过不去？</strong>
+                    <span style="font-size:13px;color:#64748b;">Confirm you're a human 一直验证失败</span>
+                </a>
+                <a href="verify-cloudflare.html" style="display:block;padding:14px 16px;border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc;">
+                    <strong style="display:block;font-size:15px;">安全验证一直转圈？</strong>
+                    <span style="font-size:13px;color:#64748b;">正在进行安全验证，进不去推特</span>
+                </a>
+            </div>
+
             <div class="meta-bar">
                 <div><strong>当前名称</strong>X (Twitter)</div>
                 <div><strong>适用系统</strong>Android 10.0+ / iOS 15+</div>
@@ -664,7 +676,7 @@
                                 <span class="ver-badge ver-stable">正式版</span>
                             </td>
                             <td style="white-space: nowrap;">2026-12-25</td>
-            <td>修复已知问题，优化信息流加载体验。</td>
+                            <td>修复已知问题，优化信息流加载体验。</td>
                         </tr>
                         <tr>
                             <td>
