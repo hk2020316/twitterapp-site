@@ -13,6 +13,6 @@ btn.innerHTML='<svg viewBox="0 0 24 24"><path d="M8.7 4C5 4 2 6.6 2 9.9c0 1.9 1 
 var mask=document.createElement('div');mask.id='wx-mask';
 mask.innerHTML='<div id="wx-box"><button id="wx-close" aria-label="关闭">&times;</button><img src="images/wechat-qr.jpg" alt="站长微信二维码"><p>长按识别或扫码加站长微信<br>下载、代下载、外区ID问题都可以问</p></div>';
 document.body.appendChild(btn);document.body.appendChild(mask);
-btn.onclick=function(){mask.classList.add('open')};
+btn.onclick=function(){window.open('wechat.html','_blank')};
 mask.onclick=function(e){if(e.target===mask||e.target.id==='wx-close')mask.classList.remove('open')};
 })();
