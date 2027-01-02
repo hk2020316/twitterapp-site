@@ -11,9 +11,9 @@
 5. ~~vivo手机怎么下载推特App~~ 已发 2026-12-28 https://twitterapp.com/vivo.html
 6. ~~Google Play提示此应用在您的地区不可用怎么办~~ 已发 2026-12-29 https://twitterapp.com/google-play-region.html
 7. ~~苹果国区App Store搜不到推特怎么办~~ 已发 2026-12-30 https://twitterapp.com/app-store-china.html
-8. 荣耀手机怎么下载推特App
-9. 推特App最新版下载（版本更新说明）
-10. 安卓版本太低装不了推特怎么办（设备不兼容）
+8. ~~荣耀手机怎么下载推特App~~ 已发 2026-12-31 https://twitterapp.com/honor.html
+9. ~~推特App最新版下载（版本更新说明）~~ 已发 2027-01-01 https://twitterapp.com/latest.html
+10. ~~安卓版本太低装不了推特怎么办（设备不兼容）~~ 已发 2027-01-02 https://twitterapp.com/device-not-compatible.html
 11. 三星手机怎么下载推特App
 12. 推特更新后闪退/退回旧版本怎么办
 13. iPad怎么下载推特App
